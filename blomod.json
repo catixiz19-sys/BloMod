@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Cinematic Interaction",
+    "description": "Craft, forge, enchant and read through animated first-person interactions with Minecraft's workstations.",
+    "version": "1.20.1",
+    "loader": "forge",
+    "file": "Cinematic Interaction-Forge-1.20.1-0.18.30.jar",
+    "url": "https://drive.google.com/file/d/17nLwPeW4hpvZ8FlozxpLThSKZ8eE4fOi/view?usp=drive_link"
+  },
+  {
+    "name": "Hands-on Delight",
+    "description": "Cook in Farmer's Delight with your own hands: the cooking pot opens up in the world and you stir the soup yourself.",
+    "version": "1.20.1",
+    "loader": "fabric",
+    "file": "handson_delight-fabric-1.20.1-1.10.0.jar",
+    "url": "https://drive.google.com/file/d/1DHocZA1StilTE3tkeu77UEwrhWKzACNd/view?usp=drive_link"
+  }
+]
